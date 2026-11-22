@@ -98,12 +98,12 @@ Latest posts from [owent.net](https://owent.net/) · [Subscribe via RSS](https:/
 <!-- RECENT-POSTS:START -->
 <!-- Generated from https://owent.net/index.xml; do not edit this block manually. -->
 
-- 2026-11-21 · [一文从零手搓大预言模型训练和推理](https://owent.net/2026/2613.html)
+- 2026-11-21 · [一文从零手搓大语言模型训练和推理](https://owent.net/2026/2613.html)
 - 2026-10-26 · [大语言模型的基石：Transformer 入坑笔记（五） - 线性注意力(Linear Attention) 的优化](https://owent.net/2026/2612.html)
 - 2026-09-07 · [大语言模型的基石：Transformer 入坑笔记（四） - 线性注意力(Linear Attention) 的基础](https://owent.net/2026/2611.html)
 - 2026-06-28 · [大语言模型的基石：Transformer 入坑笔记（三） - 注意力机制和 Transformer](https://owent.net/2026/2610.html)
-- 2026-06-25 · [大预言模型的基石：Transformer 入坑笔记（二） - 基本原理和 Word Embeddings](https://owent.net/2026/2609.html)
-- 2026-05-01 · [大预言模型的基石：Transformer 入坑笔记（一） - 大模型训练链路](https://owent.net/2026/2608.html)
+- 2026-06-25 · [大语言模型的基石：Transformer 入坑笔记（二） - 基本原理和 Word Embeddings](https://owent.net/2026/2609.html)
+- 2026-05-01 · [大语言模型的基石：Transformer 入坑笔记（一） - 大模型训练链路](https://owent.net/2026/2608.html)
 
 <!-- RECENT-POSTS:END -->
 
