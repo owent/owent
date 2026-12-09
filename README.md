@@ -98,12 +98,12 @@ Latest posts from [owent.net](https://owent.net/) · [Subscribe via RSS](https:/
 <!-- RECENT-POSTS:START -->
 <!-- Generated from https://owent.net/index.xml; do not edit this block manually. -->
 
+- 2026-12-09 · [一文手搓线性注意力（Kimi K3 的 KDA+MLA）模型训练和推理](https://owent.net/2026/2616.html)
 - 2026-11-28 · [跨平台服务端通信库（libatbus）新版本设计的性能测试](https://owent.net/2026/2615.html)
 - 2026-11-21 · [面向 CPU 缓存命中率的 AC 自动机优化](https://owent.net/2026/2614.html)
 - 2026-11-21 · [一文从零手搓大语言模型训练和推理](https://owent.net/2026/2613.html)
 - 2026-10-26 · [大语言模型的基石：Transformer 入坑笔记（五） - 线性注意力(Linear Attention) 的优化](https://owent.net/2026/2612.html)
 - 2026-09-07 · [大语言模型的基石：Transformer 入坑笔记（四） - 线性注意力(Linear Attention) 的基础](https://owent.net/2026/2611.html)
-- 2026-06-28 · [大语言模型的基石：Transformer 入坑笔记（三） - 注意力机制和 Transformer](https://owent.net/2026/2610.html)
 
 <!-- RECENT-POSTS:END -->
 
